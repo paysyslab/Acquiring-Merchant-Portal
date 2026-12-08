@@ -2,13 +2,63 @@ import tailwindcss from '@tailwindcss/vite'
 import react from '@vitejs/plugin-react'
 import { dirname, resolve } from 'node:path'
 import { fileURLToPath } from 'node:url'
-import { defineConfig } from 'vite'
+import { defineConfig, type Plugin } from 'vite'
 
 const root = dirname(fileURLToPath(import.meta.url))
 
+const BASE_PATH = '/Acquiring-Merchant-Portal/'
+
+function fixGitHubPagesRoutes(): Plugin {
+  const fixRoutes = (code: string) =>
+    code.replace(
+      /(["'`])\/pages\//g,
+      `$1${BASE_PATH}pages/`
+    )
+
+  return {
+    name: 'fix-github-pages-routes',
+    enforce: 'pre',
+    apply: 'build',
+
+    transform(code, id) {
+      if (id.includes('node_modules')) {
+        return null
+      }
+
+      if (!/\.[cm]?[jt]sx?$/.test(id.split('?')[0])) {
+        return null
+      }
+
+      const updated = fixRoutes(code)
+
+      if (updated === code) {
+        return null
+      }
+
+      return {
+        code: updated,
+        map: null,
+      }
+    },
+
+    transformIndexHtml: {
+      order: 'pre',
+      handler(html) {
+        return fixRoutes(html)
+      },
+    },
+  }
+}
+
 export default defineConfig({
-  base: './',
-  plugins: [react(), tailwindcss()],
+  base: BASE_PATH,
+
+  plugins: [
+    fixGitHubPagesRoutes(),
+    react(),
+    tailwindcss(),
+  ],
+
   build: {
     rollupOptions: {
       input: {
