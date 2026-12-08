@@ -7,7 +7,7 @@ import { defineConfig } from 'vite'
 const root = dirname(fileURLToPath(import.meta.url))
 
 export default defineConfig({
-  base: './',
+  base: '/Acquiring-Merchant-Portal/',
   plugins: [react(), tailwindcss()],
   build: {
     rollupOptions: {
