@@ -1,0 +1,43 @@
+/* Raast payment QR card. */
+.modal:has(.rq){width:400px;max-width:calc(100vw - 24px);max-height:calc(100vh - 24px);overflow-y:auto;padding:22px 22px 20px!important;box-sizing:border-box}
+.rq{--bl-gold:#d4a72c;--rq-green:#0b6b3a;--rq-deep:#084c2e;--rq-ink:#0c3b22;--rq-muted:#5c6660;text-align:left;font-family:Arial,Helvetica,sans-serif}
+.rq-card{border-radius:14px;overflow:hidden;border:1px solid #d6e3da;background:#fff;box-shadow:0 6px 20px #084c2e14}
+
+.rq-head{position:relative;background:var(--rq-green);color:#fff;padding:16px 18px 18px;border-bottom:3px solid var(--bl-gold)}
+.rq-bank{display:flex;align-items:center;gap:8px;font-size:13px;font-weight:700}
+.rq-logo{width:36px;height:36px;border-radius:8px;background:#fff;padding:2px;flex:none;box-shadow:0 0 0 1.5px var(--bl-gold)}
+.rq-logo img{width:100%;height:100%;object-fit:contain;display:block}
+.rq-bank{font-size:14px}
+.rq-type{top:22px}
+.rq-type{position:absolute;top:15px;right:16px;background:var(--bl-gold);color:var(--rq-deep);font-size:10px;font-weight:700;letter-spacing:.6px;text-transform:uppercase;padding:4px 10px;border-radius:20px;white-space:nowrap}
+.rq-head h2{margin:14px 0 0;text-align:center;font-size:24px;font-weight:700;color:#fff;letter-spacing:-.3px}
+
+.rq-body{padding:16px 18px 14px}
+.rq-merchant{text-align:center}
+.rq-merchant b{display:block;font-size:16px;color:var(--rq-ink)}
+.rq-merchant span{display:block;font-size:11px;color:var(--rq-muted);margin-top:3px}
+.rq-code{width:210px;max-width:100%;margin:14px auto 0;border:1px solid #d6e3da;border-radius:10px;padding:6px;background:#fff}
+.rq-code svg{display:block;width:100%;height:auto}
+
+.rq-amount{text-align:center;margin-top:12px}
+.rq-amount strong{display:block;font-size:24px;color:var(--rq-green);letter-spacing:-.3px}
+.rq-amount span{display:inline-flex;align-items:center;gap:5px;font-size:12px;color:var(--rq-muted);margin-top:4px}
+.rq-any{text-align:center;margin-top:12px;font-size:12px;color:var(--rq-muted)}
+
+.rq-ids{display:flex;margin:14px 0 0;background:#f1f6f2;border-radius:8px;padding:8px 4px}
+.rq-ids>div{flex:1;min-width:0;text-align:center}
+.rq-ids>div+div{border-left:1px solid #d6e3da}
+.rq-ids dt{font-size:9px;font-weight:700;letter-spacing:.6px;color:var(--rq-muted)}
+.rq-ids dd{margin:3px 0 0;font-size:12px;font-weight:700;color:var(--rq-ink);overflow-wrap:anywhere}
+
+.rq-steps{list-style:none;counter-reset:s;margin:14px 0 0;padding:0;display:grid;gap:8px}
+.rq-steps li{counter-increment:s;display:flex;gap:9px;font-size:12px;line-height:1.4;color:var(--rq-ink)}
+.rq-steps li:before{content:counter(s);flex:none;width:18px;height:18px;border-radius:50%;background:var(--rq-green);color:#fff;font-size:10px;font-weight:700;display:grid;place-items:center;margin-top:-1px}
+
+.rq-foot{background:var(--rq-green);color:#fff;font-size:10px;text-align:center;padding:9px 12px}
+
+.rq-actions{display:flex;gap:10px;margin-top:16px}
+.rq .rq-actions button{flex:1;display:inline-flex;align-items:center;justify-content:center;gap:8px;height:40px;border-radius:8px;font-size:13px;font-weight:700;background:var(--rq-green);color:#fff;white-space:nowrap;transition:background-color .15s ease-out}
+.rq .rq-actions button:hover{background:var(--rq-deep);filter:none}
+.rq .rq-actions .rq-ghost{background:#fff;color:var(--rq-green);box-shadow:inset 0 0 0 1px var(--rq-green)}
+.rq .rq-actions .rq-ghost:hover{background:#eef5f0}

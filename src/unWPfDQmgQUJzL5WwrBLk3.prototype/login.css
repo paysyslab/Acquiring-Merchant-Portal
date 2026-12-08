@@ -1,0 +1,83 @@
+/* Login screen, matched to the Bank AL Habib reference. Scoped under .bl so the older login rules never reach it. */
+.bl{--bl-green:#0b6b3a;--bl-deep:#084c2e;--bl-ink:#0c3b22;--bl-gold:#d4a72c;--bl-line:#dfe6e1;
+  min-height:100vh;background:#eef2ef;display:flex;align-items:center;justify-content:center;padding:24px;font-family:Arial,Helvetica,sans-serif}
+.bl-card{width:100%;max-width:1060px;min-height:600px;display:grid;grid-template-columns:1fr 1fr;background:#fff;border-radius:14px;overflow:hidden;box-shadow:0 10px 40px #084c2e1f}
+
+/* Hero */
+.bl-hero{position:relative;isolation:isolate;overflow:hidden;color:#fff;text-align:center;padding:36px 28px 0;display:flex;flex-direction:column;align-items:center;
+  background:radial-gradient(120% 90% at 20% 10%,#14864a 0%,#0b6b3a 45%,#064026 100%)}
+.bl-swoosh{position:absolute;inset:0;width:100%;height:100%;z-index:-1}
+.bl-hero-logo{width:92px;height:92px;border-radius:20px;background:#fff;padding:6px;box-shadow:0 8px 24px #0003,0 0 0 2px var(--bl-gold)}
+.bl-hero-logo img{width:100%;height:100%;object-fit:contain;display:block}
+.bl-hero h1{font-size:clamp(24px,2.6vw,32px);line-height:1.2;font-weight:700;margin:22px 0 0;letter-spacing:-.3px}
+
+/* Phone */
+.bl-phone{margin-top:32px;width:210px;height:400px;border-radius:34px;background:#1b1e1c;padding:8px;box-shadow:0 30px 50px #0006,inset 0 0 0 2px #444;transform:rotate(-4deg) translateY(10px)}
+.bl-phone-screen{height:100%;border-radius:27px;background:#f4f7f5;overflow:hidden;color:var(--bl-ink);text-align:left;display:flex;flex-direction:column}
+.bl-phone-status{display:flex;justify-content:space-between;align-items:center;font-size:8px;font-weight:700;padding:7px 16px 0;background:var(--bl-deep);color:#fff}
+.bl-notch{width:56px;height:14px;border-radius:10px;background:#000}
+.bl-phone-top{background:linear-gradient(160deg,var(--bl-deep),var(--bl-green));color:#fff;padding:10px 14px 18px;border-bottom:2px solid var(--bl-gold);border-radius:0 0 0 30px}
+.bl-phone-bar{display:flex;align-items:center;gap:6px;font-size:10px;font-weight:700}
+.bl-phone-emblem{width:14px;height:15px;color:#fff;stroke-width:4}
+.bl-phone-menu{margin-left:auto}
+.bl-phone-hello{margin-top:12px;font-size:9px;line-height:1.3}
+.bl-phone-hello b{display:block;font-size:12px}
+.bl-phone-tiles{display:grid;grid-template-columns:1fr 1fr;gap:7px;padding:10px 10px 0}
+.bl-tile{background:#fff;border-radius:8px;box-shadow:0 1px 4px #0b6b3a1a;padding:10px 4px;display:flex;flex-direction:column;align-items:center;gap:5px;color:var(--bl-green)}
+.bl-tile span{font-size:7.5px;color:var(--bl-ink);font-weight:600}
+.bl-sales{margin:8px 10px 10px;background:#fff;border-radius:8px;padding:9px 10px;box-shadow:0 1px 4px #0b6b3a1a;flex:1;display:flex;flex-direction:column}
+.bl-sales-head{display:flex;justify-content:space-between;font-size:8px;font-weight:600}
+.bl-sales-head em{font-style:normal;background:#e3f3e8;color:var(--bl-green);border-radius:4px;padding:1px 4px;display:inline-flex;gap:2px;align-items:center}
+.bl-sales strong{font-size:14px;color:var(--bl-green);margin-top:3px}
+.bl-bars{flex:1;display:flex;align-items:flex-end;gap:5px;margin-top:6px}
+.bl-bars i{flex:1;background:#2f9e5e;border-radius:2px 2px 0 0}
+
+/* Form */
+.bl-form{padding:34px clamp(24px,5vw,64px) 30px;display:flex;flex-direction:column;justify-content:center}
+.bl-brand{display:flex;align-items:center;justify-content:center;gap:14px;padding-bottom:20px;border-bottom:1px solid var(--bl-line)}
+.bl-brand-logo{width:64px;height:64px;object-fit:contain;flex:none}
+.bl-brand-rule{width:1px;height:40px;background:var(--bl-line)}
+.bl-brand b{display:block;font:700 28px Georgia,'Times New Roman',serif;color:var(--bl-deep);letter-spacing:-.5px;line-height:1.05;white-space:nowrap}
+.bl-brand small{display:block;font-size:16px;color:var(--bl-green);margin-top:3px}
+.bl-form h2{text-align:center;font-size:26px;font-weight:700;color:var(--bl-ink);margin:24px 0 6px}
+.bl-sub{text-align:center;color:#5c6660;font-size:13px;margin:0 0 22px}
+.bl-label{font-size:13px;font-weight:700;color:#1f2a24;margin:14px 0 7px}
+.bl-label span{color:var(--bl-gold)}
+.bl-field{display:flex;align-items:center;gap:10px;border:1px solid var(--bl-line);border-radius:8px;padding:0 14px;height:44px;color:#4d5a52;background:#fff;transition:border-color .15s ease-out,box-shadow .15s ease-out}
+.bl-field:focus-within{border-color:var(--bl-green);box-shadow:0 0 0 3px #0b6b3a1f}
+.bl .bl-field input{border:0;box-shadow:none;padding:0;height:100%;font-size:13px;color:#1f2a24;background:transparent;outline:none}
+.bl .bl-field input::placeholder{color:#7b857f}
+.bl .bl-eye{background:none;padding:4px;color:#4d5a52;display:flex}
+.bl-forgot{text-align:right;margin-top:12px}
+.bl .bl-forgot button{background:none;padding:0;color:var(--bl-green);font-size:13px;font-weight:700}
+.bl .bl-submit{margin:22px auto 0;width:min(100%,370px);height:44px;border-radius:8px;background:var(--bl-green);font-size:15px;font-weight:700;display:flex;align-items:center;justify-content:center;gap:10px;transition:background-color .15s ease-out}
+.bl .bl-submit:hover{background:var(--bl-deep);filter:none}
+
+/* Demo credentials */
+.bl-demo{margin-top:24px;border:1px solid #e6cf8a;border-radius:10px;background:#f4f8f5;padding:14px}
+.bl-demo-body{display:flex;gap:14px}
+.bl-demo-icon{color:var(--bl-green);flex:none;margin-top:2px;padding-right:12px;box-sizing:content-box;border-right:1px solid #cfdcd3}
+.bl-demo-text{flex:1;min-width:0}
+.bl-demo-head{display:flex;justify-content:space-between;align-items:center;gap:8px}
+.bl-demo-head b{font-size:15px;color:var(--bl-ink)}
+.bl .bl-demo-head button{background:none;padding:0;color:var(--bl-green);font-size:12px;font-weight:700;text-decoration:underline;text-underline-offset:2px}
+.bl-demo dl{display:grid;grid-template-columns:auto 1fr;gap:5px 12px;margin:8px 0 0;font-size:13px}
+.bl-demo dt{font-weight:600;color:#1f2a24}
+.bl-demo dd{margin:0;color:#3b4640;overflow-wrap:anywhere}
+.bl-demo-note{margin-top:10px;background:#e7eee9;border-radius:6px;padding:6px 12px;font-size:12px;font-style:italic;color:#5c6660}
+
+@media (max-width:820px){
+  .bl{padding:0;align-items:stretch}
+  .bl-card{grid-template-columns:1fr;border-radius:0;min-height:100vh}
+  .bl-hero{padding:26px 20px 24px}
+  .bl-hero h1{font-size:22px;margin-top:14px}
+  .bl-phone{display:none}
+  .bl-brand b{font-size:22px}
+  .bl-brand small{font-size:14px}
+}
+
+/* Bank logo in the sidebar and popup brand */
+.brand:has(.brandLogo){display:flex;align-items:center;gap:10px}
+.brandLogo{width:46px;height:46px;object-fit:contain;flex:none}
+.brand:has(.brandLogo) b{display:block;font:700 19px Georgia,'Times New Roman',serif;letter-spacing:-.3px;line-height:1.1;color:#084c2e;white-space:nowrap}
+.brand:has(.brandLogo) small{display:block;font-size:12px;margin-top:3px;color:#0b6b3a}
