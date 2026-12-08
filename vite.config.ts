@@ -7,7 +7,6 @@ import { defineConfig } from 'vite'
 const root = dirname(fileURLToPath(import.meta.url))
 
 export default defineConfig({
-  base: '/Acquiring-Merchant-Portal/',
   plugins: [react(), tailwindcss()],
   build: {
     rollupOptions: {
@@ -23,7 +22,6 @@ export default defineConfig({
         "rtp-later-transactions": resolve(root, 'pages/rtp-later-transactions/index.html'),
         "rtp-request": resolve(root, 'pages/rtp-request/index.html'),
         "sqrc": resolve(root, 'pages/sqrc/index.html'),
-        "sub-users": resolve(root, 'pages/sub-users/index.html'),
         "user-profile": resolve(root, 'pages/user-profile/index.html'),
       },
     },

@@ -37,7 +37,7 @@ export function LoginView(p: Props) {
           </div>
 
           <h2>Welcome Back</h2>
-          <p className="bl-sub">Sales preview — use the supplied test account only.</p>
+          <p className="bl-sub">Welcome to the Merchant Portal</p>
 
           <label className="bl-label" htmlFor="bl-email">Email <span>*</span></label>
           <div className="bl-field">
@@ -65,7 +65,7 @@ export function LoginView(p: Props) {
               <Laptop size={22} className="bl-demo-icon" />
               <div className="bl-demo-text">
                 <div className="bl-demo-head">
-                  <b>Sales Preview · Test Account</b>
+                  <b>Demo Credentials</b>
                   <button type="button" onClick={p.onFillDemo}>Fill in</button>
                 </div>
                 <dl>

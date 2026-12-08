@@ -1,1 +1,0 @@
-import React from 'react';import {Portal} from '../shared/Merchant';export default function Screen({onNavigate}:{onNavigate?:(p:string)=>void}){return <Portal page="Sub-Users" onNavigate={onNavigate}/>}
